@@ -1,0 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Log files
+*.log
+
+# IDE files
+.vscode/
+.idea/
+.project
+.settings/
+.metadata/
